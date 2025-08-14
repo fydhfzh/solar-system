@@ -1,10 +1,10 @@
 'use client';
-import { Planets } from '@/components/homepage/Planets';
+import { PlanetsComponent } from '@/components/homepage/PlanetsComponent';
 
 export default function Home() {
   return (
     <main>
-      <Planets />
+      <PlanetsComponent />
     </main>
   );
 }
